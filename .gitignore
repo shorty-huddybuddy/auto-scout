@@ -1,0 +1,14 @@
+.venv/
+.venv\
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+jobs.db
+.env
+.vscode/
+.DS_Store
+.idea/
+*.egg-info/
+dist/
+build/
